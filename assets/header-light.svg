@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Danny Clark. Painter, web builder, software founder.">
+  <style>
+    /* palette: header-dark.svg is this file with only this line changed */
+    svg { --bg:#f4f1ea; --ink:#0b0d12; --soft:#3d4148; --mute:#6b6f78; --tape:#2a5beb; --deep:#1d43b8; --on-tape:#f4f1ea; --dot:#e2ddd1; }
+    .bg { fill: var(--bg); }
+    .dot { fill: var(--dot); }
+    .serif { font-family: Newsreader, Georgia, 'Times New Roman', serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .name { fill: var(--ink); font-size: 104px; letter-spacing: -2px; animation: rise .8s ease-out both; }
+    .path { fill: var(--mute); font-size: 18px; animation: rise .8s .1s ease-out both; }
+    .band { fill: var(--tape); transform-box: fill-box; transform-origin: left; animation: paint 1.8s .5s cubic-bezier(.6,0,.3,1) both; }
+    .band-text { fill: var(--on-tape); font-size: 18px; letter-spacing: 3px; animation: fade .6s 2.2s both; }
+    .roller { animation: roll 1.8s .5s cubic-bezier(.6,0,.3,1) both; transform: translateX(804px); }
+    .roller .head { fill: var(--deep); }
+    .roller .arm { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+    .roller .grip { fill: var(--ink); }
+    .prompt { fill: var(--tape); font-size: 22px; }
+    .line { fill: var(--soft); font-size: 22px; opacity: 0; animation: cycle 12s infinite both; }
+    .l1 { opacity: 1; animation-delay: 2.6s; }
+    .l2 { animation-delay: 6.6s; }
+    .l3 { animation-delay: 10.6s; }
+    .cursor { fill: var(--tape); animation: blink 1s steps(1) infinite; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } }
+    @keyframes fade { from { opacity: 0; } }
+    @keyframes paint { from { transform: scaleX(0); } }
+    @keyframes roll { from { transform: translateX(0); } }
+    @keyframes cycle { 0% { opacity: 0; } 3% { opacity: 1; } 30% { opacity: 1; } 33% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle class="dot" cx="2" cy="2" r="1.2"/>
+    </pattern>
+  </defs>
+
+  <rect class="bg" width="1200" height="360" rx="18"/>
+  <rect width="1200" height="360" rx="18" fill="url(#grid)"/>
+
+  <text class="mono path" x="64" y="68">~/danny-clark · wiscasset, maine</text>
+  <text class="serif name" x="58" y="172">Danny Clark</text>
+
+  <!-- the roller paints the band; both share timing so the stripe ends under the roller -->
+  <rect class="band" x="56" y="200" width="804" height="54" rx="3"/>
+  <text class="mono band-text" x="82" y="234">PAINTER → WEB BUILDER → SOFTWARE FOUNDER</text>
+  <g class="roller">
+    <rect class="head" x="44" y="190" width="24" height="74" rx="10"/>
+    <path class="arm" d="M56 190 V172 H100 V146"/>
+    <rect class="grip" x="92" y="96" width="16" height="52" rx="8"/>
+  </g>
+
+  <text class="mono prompt" x="64" y="314">›</text>
+  <text class="mono line l1" x="90" y="314">building Provessa, one platform for the whole job<tspan class="cursor"> ▌</tspan></text>
+  <text class="mono line l2" x="90" y="314">co-founded Fuelviews, 100+ websites for contractors<tspan class="cursor"> ▌</tspan></text>
+  <text class="mono line l3" x="90" y="314">made starchy, a layout check at every width<tspan class="cursor"> ▌</tspan></text>
+</svg>

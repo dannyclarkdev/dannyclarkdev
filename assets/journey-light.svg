@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="College: Graduate Painting. 2017: Fuelviews, 100+ websites. Now: Provessa, one platform for the whole job.">
+  <style>
+    /* palette: journey-dark.svg is this file with only this line changed */
+    svg { --bg:#f4f1ea; --ink:#0b0d12; --soft:#3d4148; --mute:#6b6f78; --tape:#2a5beb; --deep:#1d43b8; --on-tape:#f4f1ea; --dot:#e2ddd1; }
+    .bg { fill: var(--bg); }
+    .serif { font-family: Newsreader, Georgia, 'Times New Roman', serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .track { stroke: var(--dot); stroke-width: 10; stroke-linecap: round; }
+    .paint { stroke: var(--tape); stroke-width: 10; stroke-linecap: round; stroke-dasharray: 920; animation: draw 2.4s .2s cubic-bezier(.6,0,.3,1) both; }
+    .stop circle { fill: var(--bg); stroke: var(--tape); stroke-width: 5; }
+    .stop .core { fill: var(--tape); stroke: none; }
+    .stop { transform-box: fill-box; transform-origin: center; animation: pop .5s cubic-bezier(.3,1.6,.5,1) both; }
+    .when { fill: var(--tape); font-size: 15px; letter-spacing: 3px; }
+    .what { fill: var(--ink); font-size: 34px; }
+    .why { fill: var(--soft); font-size: 17px; }
+    .label { animation: fade .6s both; }
+    .s1, .t1 { animation-delay: .3s; }
+    .s2, .t2 { animation-delay: 1.4s; }
+    .s3, .t3 { animation-delay: 2.5s; }
+    .now { fill: var(--tape); opacity: .25; transform-box: fill-box; transform-origin: center; animation: pulse 2s 3s ease-out infinite both; }
+    @keyframes draw { from { stroke-dashoffset: 920; } }
+    @keyframes pop { from { transform: scale(0); } }
+    @keyframes fade { from { opacity: 0; transform: translateY(8px); } }
+    @keyframes pulse { 0% { transform: scale(1); opacity: .35; } 100% { transform: scale(2.6); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <rect class="bg" width="1200" height="230" rx="18"/>
+
+  <line class="track" x1="140" y1="70" x2="1060" y2="70"/>
+  <line class="paint" x1="140" y1="70" x2="1060" y2="70"/>
+
+  <circle class="now" cx="1000" cy="70" r="14"/>
+  <g class="stop s1"><circle cx="200" cy="70" r="14"/><circle class="core" cx="200" cy="70" r="5"/></g>
+  <g class="stop s2"><circle cx="600" cy="70" r="14"/><circle class="core" cx="600" cy="70" r="5"/></g>
+  <g class="stop s3"><circle cx="1000" cy="70" r="14"/><circle class="core" cx="1000" cy="70" r="5"/></g>
+
+  <g class="label t1" text-anchor="middle">
+    <text class="mono when" x="200" y="128">COLLEGE</text>
+    <text class="serif what" x="200" y="168">Graduate Painting</text>
+    <text class="serif why" x="200" y="196">Started a painting company</text>
+  </g>
+  <g class="label t2" text-anchor="middle">
+    <text class="mono when" x="600" y="128">2017</text>
+    <text class="serif what" x="600" y="168">Fuelviews</text>
+    <text class="serif why" x="600" y="196">100+ websites for contractors</text>
+  </g>
+  <g class="label t3" text-anchor="middle">
+    <text class="mono when" x="1000" y="128">NOW</text>
+    <text class="serif what" x="1000" y="168">Provessa</text>
+    <text class="serif why" x="1000" y="196">One platform for the whole job</text>
+  </g>
+</svg>
