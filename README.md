@@ -1,7 +1,7 @@
 <a href="https://dannyclark.dev">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=3">
-    <img src="assets/header-light.svg?v=3" alt="Danny Clark, full-stack developer." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=4">
+    <img src="assets/header-light.svg?v=4" alt="Danny Clark, full-stack developer." width="100%">
   </picture>
 </a>
 
@@ -13,14 +13,15 @@
 </p>
 
 <p align="center">
-  I'm a full-stack developer at <a href="https://fuelviews.com">Fuelviews</a>, where we built 100+ websites for contractors.<br>
+  I'm a full-stack developer at <a href="https://fuelviews.com">Fuelviews</a>. We ship websites and software for contractors:<br>
+  estimators, portfolios, blogs, and the Laravel packages and deploy tools that run them.<br>
   Today I build <a href="https://provessa.com">Provessa</a>, one platform for the whole job.<br>
   I live in Wiscasset, Maine, and I <a href="https://dannyclark.dev/blog">write</a> about software and AI now and then.
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg?v=3">
-  <img src="assets/journey-light.svg?v=3" alt="2017: Fuelviews, 100+ websites for contractors. Now: Provessa, one platform for the whole job." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg?v=4">
+  <img src="assets/journey-light.svg?v=4" alt="2017: Fuelviews, websites and software for contractors. Now: Provessa, one platform for the whole job." width="100%">
 </picture>
 
 ## Now building
@@ -35,7 +36,6 @@
 |---|---|---|
 | 🧺 | **[starchy](https://github.com/dannyclarkdev/starchy)** · [starchy.dev](https://starchy.dev) | Checks a layout at every viewport width, not only the usual breakpoints. Made for people and for AI agents. [Read the benchmark →](https://dannyclark.dev/blog/starchy-benchmark) |
 | 🐉 | **[demgem](https://github.com/dannyclarkdev/demgem)** | An open source campaign manager for Dungeon Masters and Game Masters. |
-| 🚀 | **[fuelviews](https://github.com/fuelviews)** | The Laravel packages behind every Fuelviews site: sitemaps, robots.txt, Cloudflare cache, forms, navigation. |
 
 ## Latest writing
 
