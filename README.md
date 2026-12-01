@@ -1,7 +1,7 @@
 <a href="https://dannyclark.dev">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" alt="Danny Clark. Founder of Provessa, co-founder of Fuelviews." width="100%">
+    <img src="assets/header-light.svg" alt="Danny Clark, full-stack developer." width="100%">
   </picture>
 </a>
 
@@ -13,14 +13,14 @@
 </p>
 
 <p align="center">
-  I co-founded <a href="https://fuelviews.com">Fuelviews</a> in 2017, and we built 100+ websites for contractors.<br>
+  I'm a full-stack developer at <a href="https://fuelviews.com">Fuelviews</a>, where we built 100+ websites for contractors.<br>
   Today I build <a href="https://provessa.com">Provessa</a>, one platform for the whole job.<br>
   I live in Wiscasset, Maine, and I <a href="https://dannyclark.dev/blog">write</a> about software and AI now and then.
 </p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
-  <img src="assets/journey-light.svg" alt="2017: Fuelviews, 100+ websites for contractors. 2026: starchy, a layout check at every width. Now: Provessa, one platform for the whole job." width="100%">
+  <img src="assets/journey-light.svg" alt="2017: Fuelviews, 100+ websites for contractors. Now: Provessa, one platform for the whole job." width="100%">
 </picture>
 
 ## Now building
