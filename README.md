@@ -1,7 +1,7 @@
 <a href="https://dannyclark.dev">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" alt="Danny Clark, full-stack developer." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=3">
+    <img src="assets/header-light.svg?v=3" alt="Danny Clark, full-stack developer." width="100%">
   </picture>
 </a>
 
@@ -19,8 +19,8 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
-  <img src="assets/journey-light.svg" alt="2017: Fuelviews, 100+ websites for contractors. Now: Provessa, one platform for the whole job." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg?v=3">
+  <img src="assets/journey-light.svg?v=3" alt="2017: Fuelviews, 100+ websites for contractors. Now: Provessa, one platform for the whole job." width="100%">
 </picture>
 
 ## Now building
