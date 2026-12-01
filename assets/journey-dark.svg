@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="College: Graduate Painting. 2017: Fuelviews, 100+ websites. Now: Provessa, one platform for the whole job.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="2017: Fuelviews, 100+ websites for contractors. 2026: starchy, a layout check at every width. Now: Provessa, one platform for the whole job.">
   <style>
     /* palette: journey-dark.svg is this file with only this line changed */
     svg { --bg:#0d1117; --ink:#f4f1ea; --soft:#c3c7cf; --mute:#7d8590; --tape:#4a78ff; --deep:#2a5beb; --on-tape:#0b0d12; --dot:#1f2630; }
@@ -38,14 +38,14 @@
   <g class="stop s3"><circle cx="1000" cy="70" r="14"/><circle class="core" cx="1000" cy="70" r="5"/></g>
 
   <g class="label t1" text-anchor="middle">
-    <text class="mono when" x="200" y="128">COLLEGE</text>
-    <text class="serif what" x="200" y="168">Graduate Painting</text>
-    <text class="serif why" x="200" y="196">Started a painting company</text>
+    <text class="mono when" x="200" y="128">2017</text>
+    <text class="serif what" x="200" y="168">Fuelviews</text>
+    <text class="serif why" x="200" y="196">100+ websites for contractors</text>
   </g>
   <g class="label t2" text-anchor="middle">
-    <text class="mono when" x="600" y="128">2017</text>
-    <text class="serif what" x="600" y="168">Fuelviews</text>
-    <text class="serif why" x="600" y="196">100+ websites for contractors</text>
+    <text class="mono when" x="600" y="128">2026</text>
+    <text class="serif what" x="600" y="168">starchy</text>
+    <text class="serif why" x="600" y="196">A layout check at every width</text>
   </g>
   <g class="label t3" text-anchor="middle">
     <text class="mono when" x="1000" y="128">NOW</text>

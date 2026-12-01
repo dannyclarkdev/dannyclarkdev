@@ -1,7 +1,7 @@
 <a href="https://dannyclark.dev">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" alt="Danny Clark. Painter, web builder, software founder." width="100%">
+    <img src="assets/header-light.svg" alt="Danny Clark. Founder of Provessa, co-founder of Fuelviews." width="100%">
   </picture>
 </a>
 
@@ -13,14 +13,14 @@
 </p>
 
 <p align="center">
-  I started a painting company in college. Then I co-founded <a href="https://fuelviews.com">Fuelviews</a>,<br>
-  and we built 100+ websites for contractors. Today I build <a href="https://provessa.com">Provessa</a>, one platform for the whole job.<br>
-  I live in Wiscasset, Maine, and I <a href="https://dannyclark.dev/blog">write</a> now and then.
+  I co-founded <a href="https://fuelviews.com">Fuelviews</a> in 2017, and we built 100+ websites for contractors.<br>
+  Today I build <a href="https://provessa.com">Provessa</a>, one platform for the whole job.<br>
+  I live in Wiscasset, Maine, and I <a href="https://dannyclark.dev/blog">write</a> about software and AI now and then.
 </p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
-  <img src="assets/journey-light.svg" alt="College: Graduate Painting. 2017: Fuelviews, 100+ websites for contractors. Now: Provessa, one platform for the whole job." width="100%">
+  <img src="assets/journey-light.svg" alt="2017: Fuelviews, 100+ websites for contractors. 2026: starchy, a layout check at every width. Now: Provessa, one platform for the whole job." width="100%">
 </picture>
 
 ## Now building
@@ -61,11 +61,9 @@
 ## Tools I reach for
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,livewire,alpinejs,react,ts,tailwind,vite,postgres,aws,cloudflare,linux,githubactions&theme=dark">
-  <img src="https://skillicons.dev/icons?i=php,laravel,livewire,alpinejs,react,ts,tailwind,vite,postgres,aws,cloudflare,linux,githubactions&theme=light" alt="PHP, Laravel, Livewire, Alpine.js, React, TypeScript, Tailwind CSS, Vite, PostgreSQL, AWS, Cloudflare, Linux, GitHub Actions">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,js,ts,react,aws,py&theme=dark">
+  <img src="https://skillicons.dev/icons?i=php,js,ts,react,aws,py&theme=light" alt="PHP, JavaScript, TypeScript, React, AWS, Python">
 </picture>
-
-Plus Filament, Laravel Forge, and a lot of time in Claude Code.
 
 ## Contributions
 
@@ -74,4 +72,4 @@ Plus Filament, Laravel Forge, and a lot of time in Claude Code.
   <img src="https://raw.githubusercontent.com/dannyclarkdev/dannyclarkdev/output/snake-light.svg" alt="A snake eats my GitHub contribution graph" width="100%">
 </picture>
 
-<p align="center"><sub>Painted by hand in Maine. Rolled out by GitHub Actions.</sub></p>
+<p align="center"><sub>Made in Maine. Updated daily by GitHub Actions.</sub></p>
