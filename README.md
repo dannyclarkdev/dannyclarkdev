@@ -61,8 +61,8 @@
 ## Tools I reach for
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,js,ts,react,aws,py&theme=dark">
-  <img src="https://skillicons.dev/icons?i=php,js,ts,react,aws,py&theme=light" alt="PHP, JavaScript, TypeScript, React, AWS, Python">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php%2Cjs%2Cts%2Creact%2Caws%2Cpy&theme=dark">
+  <img src="https://skillicons.dev/icons?i=php%2Cjs%2Cts%2Creact%2Caws%2Cpy&theme=light" alt="PHP, JavaScript, TypeScript, React, AWS, Python">
 </picture>
 
 ## Contributions
