@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Danny Clark, full-stack developer.">
   <style>
     /* palette: header-dark.svg is this file with only this line changed */
-    svg { --bg:#0d1117; --ink:#f4f1ea; --soft:#c3c7cf; --mute:#7d8590; --tape:#4a78ff; --deep:#2a5beb; --on-tape:#0b0d12; --dot:#1f2630; --card:#141a22; --warn:#d29922; --ok:#3fb950; }
+    svg { --bg:#0d1117; --ink:#f4f1ea; --soft:#c3c7cf; --mute:#7d8590; --tape:#4a78ff; --deep:#2a5beb; --on-tape:#0b0d12; --dot:#1f2630; }
     .bg { fill: var(--bg); }
     .dot { fill: var(--dot); }
     .serif { font-family: Newsreader, Georgia, 'Times New Roman', serif; }
@@ -22,24 +22,7 @@
     .tag { fill: var(--soft); font-size: 28px; animation: rise .6s 1.1s both; }
     .hl { fill: var(--tape); }
 
-    /* 3. the deploy card: each row flips from building to live */
-    .card { fill: var(--card); stroke: var(--dot); stroke-width: 2; animation: rise .6s .3s both; }
-    .card-title { fill: var(--mute); font-size: 14px; letter-spacing: 2px; animation: fade .4s .5s both; }
-    .rule { stroke: var(--dot); stroke-width: 2; animation: fade .4s .5s both; }
-    .app { fill: var(--ink); font-size: 18px; }
-    .row { animation: fade .4s both; }
-    .building { fill: var(--warn); font-size: 15px; opacity: 0; animation: hold linear; }
-    .pulse { fill: var(--warn); opacity: 0; animation: flicker linear; }
-    .live { fill: var(--ok); font-size: 15px; animation: pop .35s cubic-bezier(.3,1.6,.5,1) both; }
-    .okdot { fill: var(--ok); transform-box: fill-box; transform-origin: center; animation: pop .35s cubic-bezier(.3,1.6,.5,1) both; }
-    .r1 { animation-delay: .6s; }  .r1 .building, .r1 .pulse { animation-duration: 1.6s; animation-delay: 0s; }  .r1 .live, .r1 .okdot { animation-delay: 1.6s; }
-    .r2 { animation-delay: .75s; } .r2 .building, .r2 .pulse { animation-duration: 2.1s; animation-delay: 0s; }  .r2 .live, .r2 .okdot { animation-delay: 2.1s; }
-    .r3 { animation-delay: .9s; }  .r3 .building, .r3 .pulse { animation-duration: 2.6s; animation-delay: 0s; }  .r3 .live, .r3 .okdot { animation-delay: 2.6s; }
-    @keyframes hold { from, to { opacity: 1; } }
-    @keyframes flicker { 0%, 30%, 60%, 90%, 100% { opacity: 1; } 15%, 45%, 75% { opacity: .25; } }
-    @keyframes pop { from { opacity: 0; transform: scale(.6); } }
-
-    /* 4. the prompt cycles through what I do */
+    /* 3. the prompt cycles through what I do */
     .prompt { fill: var(--tape); font-size: 22px; animation: fade .4s 1.4s both; }
     .line { fill: var(--soft); font-size: 22px; opacity: 0; animation: cycle 16s infinite both; }
     .l1 { opacity: 1; animation-delay: 1.6s; }
@@ -81,29 +64,6 @@
   <text class="serif name final" x="58" y="172">Danny Clark</text>
 
   <text class="serif tag" x="64" y="226">Full-stack developer at <tspan class="hl">Fuelviews</tspan>.</text>
-
-  <rect class="card" x="780" y="52" width="356" height="232" rx="14"/>
-  <text class="mono card-title" x="806" y="88">DEPLOYS</text>
-  <line class="rule" x1="780" y1="106" x2="1136" y2="106"/>
-
-  <g class="row r1">
-    <circle class="pulse" cx="812" cy="146" r="6"/><circle class="okdot" cx="812" cy="146" r="6"/>
-    <text class="mono app" x="830" y="152">provessa</text>
-    <text class="mono building" x="1110" y="152" text-anchor="end">building…</text>
-    <text class="mono live" x="1110" y="152" text-anchor="end">live · beta</text>
-  </g>
-  <g class="row r2">
-    <circle class="pulse" cx="812" cy="196" r="6"/><circle class="okdot" cx="812" cy="196" r="6"/>
-    <text class="mono app" x="830" y="202">starchy</text>
-    <text class="mono building" x="1110" y="202" text-anchor="end">building…</text>
-    <text class="mono live" x="1110" y="202" text-anchor="end">live</text>
-  </g>
-  <g class="row r3">
-    <circle class="pulse" cx="812" cy="246" r="6"/><circle class="okdot" cx="812" cy="246" r="6"/>
-    <text class="mono app" x="830" y="252">dannyclark.dev</text>
-    <text class="mono building" x="1110" y="252" text-anchor="end">building…</text>
-    <text class="mono live" x="1110" y="252" text-anchor="end">live</text>
-  </g>
 
   <text class="mono prompt" x="64" y="318">›</text>
   <text class="mono line l1" x="90" y="318">building Provessa, one platform for the whole job<tspan class="cursor"> ▌</tspan></text>
